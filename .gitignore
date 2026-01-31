@@ -1,0 +1,48 @@
+# ---> Go
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, build output
+*.test
+*.out
+
+# Go workspace files
+bin/
+pkg/
+
+# Coverage files
+*.cover
+*.cov
+*.prof
+
+# Dependency directories (if vendored)
+vendor/
+
+# ---> JetBrains (GoLand)
+# User-specific files
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/dictionaries
+.idea/vcs.xml
+.idea/jsLibraryMappings.xml
+
+# Generated files
+.idea/**/contentModel.xml
+.idea/**/dataSources/
+.idea/**/dataSources.ids
+.idea/**/dataSources.local.xml
+.idea/**/sqlDataSources.xml
+.idea/**/dynamic.xml
+.idea/**/uiDesigner.xml
+
+# Sensitive or temporary files
+.idea/**/gradle.xml
+.idea/**/libraries
+
+# Misc
+*.iml
+out/
